@@ -1,10 +1,5 @@
 [
   {
-    "at": "2026-11-07T13:57:16Z",
-    "kind": "heartbeat",
-    "detail": "alive, queue empty"
-  },
-  {
     "at": "2026-11-07T18:26:39Z",
     "kind": "heartbeat",
     "detail": "alive, queue empty"
@@ -496,6 +491,11 @@
   },
   {
     "at": "2026-12-09T04:36:00Z",
+    "kind": "heartbeat",
+    "detail": "alive, queue empty"
+  },
+  {
+    "at": "2026-12-09T18:24:29Z",
     "kind": "heartbeat",
     "detail": "alive, queue empty"
   }
