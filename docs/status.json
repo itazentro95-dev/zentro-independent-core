@@ -2,7 +2,7 @@
   "system": "zentro-independent-core",
   "alive": true,
   "last_run": {
-    "at": "2026-12-20T00:53:25Z",
+    "at": "2026-12-20T05:47:02Z",
     "kind": "heartbeat",
     "detail": "alive, queue empty"
   },
@@ -10,11 +10,6 @@
     "done": 1
   },
   "recent_runs": [
-    {
-      "at": "2026-12-18T10:47:14Z",
-      "kind": "heartbeat",
-      "detail": "alive, queue empty"
-    },
     {
       "at": "2026-12-18T16:32:24Z",
       "kind": "heartbeat",
@@ -57,6 +52,11 @@
     },
     {
       "at": "2026-12-20T00:53:25Z",
+      "kind": "heartbeat",
+      "detail": "alive, queue empty"
+    },
+    {
+      "at": "2026-12-20T05:47:02Z",
       "kind": "heartbeat",
       "detail": "alive, queue empty"
     }
